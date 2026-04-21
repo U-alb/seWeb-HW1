@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+
+    <xs:element name="recipes">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="recipe" type="recipeType" minOccurs="0" maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:complexType name="recipeType">
+        <xs:sequence>
+            <xs:element name="title" type="xs:string"/>
+            <xs:element name="cuisine" type="xs:string" minOccurs="1" maxOccurs="2"/>
+            <xs:element name="difficulty" type="xs:string"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:int" use="required"/>
+    </xs:complexType>
+
+    <xs:simpleType name="cuisineType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="Italian"/>
+            <xs:enumeration value="Asian"/>
+            <xs:enumeration value="Mexican"/>
+            <xs:enumeration value="French"/>
+            <xs:enumeration value="American"/>
+            <xs:enumeration value="Indian"/>
+            <xs:enumeration value="Mediterranean"/>
+            <xs:enumeration value="British"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="difficultyType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="Beginner"/>
+            <xs:enumeration value="Intermediate"/>
+            <xs:enumeration value="Advanced"/>
+        </xs:restriction>
+    </xs:simpleType>
+</xs:schema>

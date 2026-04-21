@@ -1,0 +1,38 @@
+body {
+    background-color: #eaeac4;  /* light gray */
+}
+
+.btn-primary {
+    background-color: #6f42c1;  /* purple */
+    border-color: #6f42c1;
+}
+.btn-primary:hover {
+    background-color: #5a32a3;
+    border-color: #5a32a3;
+}
+
+.table thead th {
+    background-color: #343a40;  /* dark */
+    color: white;
+}
+
+.container {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+a {
+    color: #d63384;  /* pink */
+}
+a:hover {
+    color: #a91e63;
+}
+
+tr.bg-match td {
+    background-color: #ffe082 !important;  /* lighter yellow */
+}
+tr.bg-other td {
+    background-color: #c8e6c9 !important;  /* lighter green */
+}

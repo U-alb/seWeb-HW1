@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<users>
+    <user id="1">
+        <name>Ion</name>
+        <surname>Dud</surname>
+        <skillLevel>Intermediate</skillLevel>
+        <preferredCuisine>Italian</preferredCuisine>
+    </user>
+    <user id="2">
+        <name>Testulescu</name>
+        <surname>Testovici</surname>
+        <skillLevel>Beginner</skillLevel>
+        <preferredCuisine>Italian</preferredCuisine>
+    </user>
+</users>
